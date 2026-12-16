@@ -394,6 +394,14 @@
         ],
         [
             "orochi_plugins",
+            "dnscache",
+            "https://github.com/dadokkio/orochi_plugins",
+            "dnscache.zip",
+            "[2026-12-16] Lists the DNS answers cached by the Windows DNS Client service",
+            "Windows"
+        ],
+        [
+            "orochi_plugins",
             "idt",
             "https://github.com/dadokkio/orochi_plugins",
             "idt.zip",

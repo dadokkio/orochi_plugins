@@ -8,7 +8,7 @@ Curated catalog of Volatility 3 plugins for [Orochi](https://github.com/LDO-CERT
 
 | Orochi Version | Volatility 3 | Python | Compatible `orochi_plugins` Ref | Notes |
 | --- | --- | --- | --- | --- |
-| `>= 2.7.0` (`new` / `master`) | `2.28.3` | `3.13 – 3.15` | `main` (all 33 `.zip` packages) | Updated for Vol3 `2.28.3` APIs (`ModuleRequirement`, `PsList 3.x`, `FileScan 2.x`, `HiveList 2.x`, `linux.utilities.modules 3.x`) |
+| `>= 2.7.0` (`new` / `master`) | `2.28.3` | `3.13 – 3.15` | `main` (all 34 `.zip` packages) | Updated for Vol3 `2.28.3` APIs (`ModuleRequirement`, `PsList 3.x`, `FileScan 2.x`, `HiveList 2.x`, `linux.utilities.modules 3.x`) |
 | `<= 2.6.x` (legacy) | `2.0 – 2.7` | `3.9 – 3.12` | Commit `91d7967` (8 legacy `.zip` packages) | Uses legacy `TranslationLayerRequirement` / `SymbolTableRequirement` and `PsList 2.x` |
 
 **Platform notes:**
@@ -68,6 +68,7 @@ Curated catalog of Volatility 3 plugins for [Orochi](https://github.com/LDO-CERT
 | [orchechik](https://github.com/orchechik) | [check_spoof](https://github.com/orchechik/check_spoof) | 🪟 | - | 2023-05-02 | Detects PPID and process parameter spoofing in Windows memory |
 | [orochi_plugins](https://github.com/dadokkio/orochi_plugins) | [apihooks](https://github.com/dadokkio/orochi_plugins) | 🪟 | [apihooks.zip](apihooks.zip) | 2026-11-23 | Detects user-mode inline API hooks (JMP/CALL/trampolines) in exported DLL functions |
 | [orochi_plugins](https://github.com/dadokkio/orochi_plugins) | [clipboard](https://github.com/dadokkio/orochi_plugins) | 🪟 | [clipboard.zip](clipboard.zip) | 2026-11-23 | Extracts Windows clipboard formats and text content from tagWINDOWSTATION structures |
+| [orochi_plugins](https://github.com/dadokkio/orochi_plugins) | [dnscache](https://github.com/dadokkio/orochi_plugins) | 🪟 | [dnscache.zip](dnscache.zip) | 2026-12-16 | Lists the DNS answers cached by the Windows DNS Client service |
 | [orochi_plugins](https://github.com/dadokkio/orochi_plugins) | [idt](https://github.com/dadokkio/orochi_plugins) | 🪟 | [idt.zip](idt.zip) | 2026-11-23 | Displays Windows CPU Interrupt Descriptor Table (IDT) entries and flags unknown handlers |
 | [orochi_plugins](https://github.com/dadokkio/orochi_plugins) | [linux_arp](https://github.com/dadokkio/orochi_plugins) | 🐧 | [linux_arp.zip](linux_arp.zip) | 2026-11-23 | Extracts the Linux kernel IPv4 ARP/neighbor cache from arp_tbl |
 | [orochi_plugins](https://github.com/dadokkio/orochi_plugins) | [linux_check_fop](https://github.com/dadokkio/orochi_plugins) | 🐧 | [linux_check_fop.zip](linux_check_fop.zip) | 2026-11-23 | Audits Linux file_operations/proc_ops pointers on /proc and open files for rootkit hooks |

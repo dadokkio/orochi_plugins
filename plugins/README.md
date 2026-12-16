@@ -10,6 +10,7 @@ Each plugin is also packaged at the repository root as a flat Orochi-compatible 
 | --- | --- | --- | --- | --- |
 | [apihooks.py](apihooks.py) | `custom.apihooks.ApiHooks` | Windows | `../apihooks.zip` | `capstone`, `pefile` *(pre-installed in Orochi)* |
 | [clipboard.py](clipboard.py) | `custom.clipboard.Clipboard` | Windows | `../clipboard.zip` | None |
+| [dnscache.py](dnscache.py) | `custom.dnscache.DnsCache` | Windows | `../dnscache.zip` | None |
 | [idt.py](idt.py) | `custom.idt.Idt` | Windows | `../idt.zip` | None |
 | [messagehooks.py](messagehooks.py) | `custom.messagehooks.MessageHooks` | Windows | `../messagehooks.zip` | None |
 | [screenshot.py](screenshot.py) | `custom.screenshot.Screenshot` | Windows | `../screenshot.zip` | `pillow` *(pre-installed in Orochi)* |
@@ -166,6 +167,25 @@ vol -p plugins -f memory.raw clipboard.Clipboard
 ```text
 Session  WindowStation  Format          Handle              Object              Size  Data
 1        WinSta0        CF_UNICODETEXT  0xffff8f0123456780  0xffff8f0123456780  42    https://internal.corp/admin?token=...
+```
+
+---
+
+### `dnscache` (`DnsCache`)
+Lists the DNS answers (A, AAAA, CNAME, PTR) in the memory of the Windows DNS Client service (`dnsrslvr.dll`), expired ones not yet overwritten included. It looks for the public `DNS_RECORD` structure, so it needs no symbols besides the kernel ones. Tested on a Windows XP SP3 x86 image; not tried yet on a real x64 image.
+
+The Orochi network view reads its rows: they fill the DNS records table and, from Orochi 2.8.5, the names are shown next to the connections.
+
+**Examples:**
+```bash
+vol -p plugins -f memory.raw dnscache.DnsCache
+```
+
+**Example output:**
+```text
+PID   Process      Offset   Domain                          Type   Address                         TTL
+1164  svchost.exe  0xb0810  update.microsoft.com            CNAME  update.microsoft.com.nsatc.net  263
+1164  svchost.exe  0xcf5f8  update.microsoft.com.nsatc.net  A      65.55.5.253                     263
 ```
 
 ---
